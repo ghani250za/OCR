@@ -1,0 +1,5 @@
+{
+  "name": "Copy of محول الصور إلى نص (OCR)",
+  "description": "استخرج النصوص من الصور باستخدام تقنية Tesseract OCR محلياً.",
+  "requestFramePermissions": []
+}
